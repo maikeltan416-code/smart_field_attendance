@@ -5,7 +5,7 @@ Program Studi D4 Teknologi Rekayasa Perangkat Lunak, Politeknik Negeri Batam
 
 - **Nama:** Maikel Trosten Aurelio Naibaho
 - **NIM:** 4342511016
-- **GitHub:** https://github.com/maikeltan416-code/smart-presensi-flutter
+- **GitHub:** https://github.com/maikeltan416-code/smart_field_attendance
 - **Application ID:** `id.ac.polibatam.smart_field_attendance`
 
 ---
